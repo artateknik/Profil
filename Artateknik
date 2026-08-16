@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arta Teknik - Service, Jual & Tukar Tambah Mesin Hitung Uang Semarang & DIY</title>
+    <meta name="description" content="Spesialis service mesin hitung uang, jual mesin hitung uang baru/second, dan tukar tambah di Semarang, Jawa Tengah & DIY. Hubungi Aji: 085799942883">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            600: '#0369a1',
+                            700: '#075985',
+                            800: '#0c4a6e',
+                            900: '#0a3651',
+                        },
+                        whatsapp: '#25D366',
+                        whatsappDark: '#128C7E'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .bg-pattern {
+            background-color: #0f172a;
+            background-image: radial-gradient(#1e293b 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- TOP HEADER INFORMATIONAL BAR -->
+    <div class="bg-slate-900 text-slate-300 text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4 flex-wrap">
+                <span class="flex items-center gap-1.5"><i class="fa-solid font-bold fa-location-dot text-brand-500"></i> Jl. Jaten IV, Pedurungan Tengah, Semarang</span>
+                <span class="hidden md:inline-flex items-center gap-1.5"><i class="fa-solid fa-map-location-dot text-emerald-400"></i> Melayani Area Jawa Tengah & DIY</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:085799942883" class="hover:text-white transition flex items-center gap-1.5 font-semibold">
+                    <i class="fa-solid fa-phone text-emerald-400"></i> 0857-9994-2883 (Mas Aji)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- LOGO -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 bg-gradient-to-tr from-brand-700 to-brand-500 rounded-xl flex items-center justify-center text-white shadow-md shadow-brand-500/20 group-hover:scale-105 transition transform">
+                        <i class="fa-solid fa-money-bill-wave text-2xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl font-extrabold tracking-tight text-slate-900 block leading-tight">AJI TEKNIK</span>
+                        <span class="text-xs font-semibold text-brand-600 tracking-wider uppercase">Spesialis Mesin Hitung Uang</span>
+                    </div>
+                </a>
+
+                <!-- DESKTOP MENU -->
+                <div class="hidden lg:flex items-center gap-8 font-medium text-slate-700 text-sm">
+                    <a href="#layanan" class="hover:text-brand-600 transition">Layanan Utama</a>
+                    <a href="#katalog" class="hover:text-brand-600 transition">Katalog Unit</a>
+                    <a href="#tukar-tambah" class="hover:text-brand-600 transition">Simulasi Tukar Tambah</a>
+                    <a href="#area" class="hover:text-brand-600 transition">Area Layanan</a>
+                    <a href="#lokasi" class="hover:text-brand-600 transition">Lokasi & Kontak</a>
+                </div>
+
+                <!-- CTA WHATSAPP NAV BUTTON -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="https://wa.me/6285799942883?text=Halo%20Mas%20Aji,%20saya%20ingin%20konsultasi%20mengenai%20mesin%20hitung%20uang" target="_blank" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition transform active:scale-95 text-sm">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Chat Mas Aji</span>
+                    </a>
+                </div>
+
+                <!-- MOBILE MENU TOGGLE -->
+                <button id="mobileMenuBtn" class="lg:hidden p-2 text-slate-700 hover:text-brand-600 focus:outline-none" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars text-2xl" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU DRAWER -->
+        <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-6 space-y-3">
+            <a href="#layanan" class="block py-2 text-slate-700 font-medium hover:text-brand-600">Layanan Utama</a>
+            <a href="#katalog" class="block py-2 text-slate-700 font-medium hover:text-brand-600">Katalog Unit</a>
+            <a href="#tukar-tambah" class="block py-2 text-slate-700 font-medium hover:text-brand-600">Simulasi Tukar Tambah</a>
+            <a href="#area" class="block py-2 text-slate-700 font-medium hover:text-brand-600">Area Layanan</a>
+            <a href="#lokasi" class="block py-2 text-slate-700 font-medium hover:text-brand-600">Lokasi & Kontak</a>
+            <div class="pt-2">
+                <a href="https://wa.me/6285799942883?text=Halo%20Mas%20Aji,%20saya%20ingin%20konsultasi%20mesin%20hitung%20uang" target="_blank" class="w-full flex items-center justify-center gap-2 bg-emerald-600 text-white font-semibold py-3 rounded-xl shadow">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Hubungi WhatsApp (085799942883)</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 text-white overflow-hidden py-16 lg:py-24">
+        <!-- Decorative Glow Background -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Text -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-brand-500/20 border border-brand-400/30 text-brand-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider">
+                        <i class="fa-solid fa-shield-halved text-emerald-400"></i> Terpercaya di Semarang, Jawa Tengah & DIY
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-white">
+                        Solusi Cepat & Bergaransi <br class="hidden sm:inline">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-300 via-blue-400 to-emerald-400">Mesin Hitung Uang Anda</span>
+                    </h1>
+                    
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Kami melayani <strong>Jasa Service Panggilan</strong>, <strong>Jual Mesin Hitung Uang Baru & Second Berkualitas</strong>, serta <strong>Tukar Tambah Mesin Lama</strong>. Bergaransi, respon cepat, dan teknisi berpengalaman.
+                    </p>
+
+                    <!-- Feature Badges -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 text-xs sm:text-sm text-slate-300 font-medium">
+                        <span class="flex items-center gap-2 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
+                            <i class="fa-solid fa-circle-check text-emerald-400"></i> Teknisi Panggilan ke Tempat
+                        </span>
+                        <span class="flex items-center gap-2 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
+                            <i class="fa-solid fa-circle-check text-emerald-400"></i> Sparepart Original
+                        </span>
+                        <span class="flex items-center gap-2 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
+                            <i class="fa-solid fa-circle-check text-emerald-400"></i> Garansi Pengerjaan
+                        </span>
+                    </div>
+
+                    <!-- CTA Group -->
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="https://wa.me/6285799942883?text=Halo%20Mas%20Aji,%20saya%20butuh%20service%20/%20membeli%20mesin%20hitung%20uang" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-emerald-600/30 hover:shadow-emerald-600/50 transition transform hover:-translate-y-0.5 text-base">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>Konsultasi Bebas (Mas Aji)</span>
+                        </a>
+                        <a href="#tukar-tambah" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 font-semibold px-6 py-4 rounded-xl transition text-base">
+                            <i class="fa-solid fa-calculator text-brand-400"></i>
+                            <span>Estimasi Tukar Tambah</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Card Widget -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-800/90 border border-slate-700 p-6 sm:p-8 rounded-2xl shadow-2xl backdrop-blur-md relative">
+                        <div class="absolute -top-3 -right-3 bg-emerald-500 text-slate-950 font-bold text-xs uppercase px-3 py-1 rounded-full shadow">
+                            Fast Response
+                        </div>
+
+                        <h2 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-headset text-brand-400"></i> Butuh Bantuan Cepat?
+                        </h2>
+                        <p class="text-slate-400 text-sm mb-6">Pilih layanan yang Anda butuhkan untuk penanganan langsung dari teknisi kami:</p>
+
+                        <div class="space-y-3">
+                            <button onclick="quickSelectWhatsApp('Jasa Service Panggilan Mesin Hitung Uang')" class="w-full text-left p-3.5 bg-slate-700/60 hover:bg-brand-600/30 border border-slate-600/60 hover:border-brand-500 rounded-xl transition flex items-center justify-between group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-brand-500/20 text-brand-400 flex items-center justify-center group-hover:scale-110 transition">
+                                        <i class="fa-solid fa-wrench"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-white text-sm">Service Mesin Macet / Rusak</h3>
+                                        <p class="text-slate-400 text-xs">Panggilan ke bank, kantor, toko & instansi</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-slate-500 group-hover:text-brand-400 transition"></i>
+                            </button>
+
+                            <button onclick="quickSelectWhatsApp('Beli Mesin Hitung Uang Baru / Second')" class="w-full text-left p-3.5 bg-slate-700/60 hover:bg-emerald-600/30 border border-slate-600/60 hover:border-emerald-500 rounded-xl transition flex items-center justify-between group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center group-hover:scale-110 transition">
+                                        <i class="fa-solid fa-cart-shopping"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-white text-sm">Beli Unit Baru / Second</h3>
+                                        <p class="text-slate-400 text-xs">Unit siap pakai, garansi & deteksi uang palsu</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-slate-500 group-hover:text-emerald-400 transition"></i>
+                            </button>
+
+                            <button onclick="quickSelectWhatsApp('Tukar Tambah Mesin Hitung Uang Lama')" class="w-full text-left p-3.5 bg-slate-700/60 hover:bg-amber-600/30 border border-slate-600/60 hover:border-amber-500 rounded-xl transition flex items-center justify-between group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center group-hover:scale-110 transition">
+                                        <i class="fa-solid fa-rotate text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-white text-sm">Tukar Tambah Mesin Lama</h3>
+                                        <p class="text-slate-400 text-xs">Mesin lama dihargai tinggi untuk penggantian baru</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-slate-500 group-hover:text-amber-400 transition"></i>
+                            </button>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-slate-700 flex items-center justify-between text-xs text-slate-400">
+                            <span><i class="fa-solid fa-user-tie text-brand-400 mr-1"></i> Owner/Teknisi: <strong>Mas Aji</strong></span>
+                            <span><i class="fa-solid fa-phone text-emerald-400 mr-1"></i> 085799942883</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="layanan" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-sm tracking-wider uppercase">Layanan Profesional</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Solusi Lengkap Mesin Hitung Uang</h2>
+                <p class="text-slate-600 mt-4 text-base">
+                    Melayani kebutuhan operasional kasir bank, koperasi, toko emas, retail, SPBU, dan perkantoran di seluruh Jawa Tengah & DIY.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl transition transform hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-brand-100 text-brand-600 rounded-2xl flex items-center justify-center text-2xl font-bold mb-6">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Service & Maintenance</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Perbaikan mesin hitung uang macet, sensor mata tidak terbaca, bunyi bising, salah hitung, atau error motherboard. Pengerjaan cepat & teliti.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Service Panggilan On-Site</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Pembersihan Optik & Calibration</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Pengantian Sparepart Asli</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Garansi Pasca Service</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6285799942883?text=Halo%20Mas%20Aji,%20saya%20mau%20minta%20layanan%20service%20mesin%20hitung%20uang" target="_blank" class="w-full text-center py-3 bg-slate-900 hover:bg-brand-600 text-white font-semibold rounded-xl transition text-sm">
+                        Pesan Service
+                    </a>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl transition transform hover:-translate-y-1 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-brand-600 text-white text-xs font-bold px-3 py-1 rounded-bl-xl uppercase">
+                        Favorit Pelanggan
+                    </div>
+                    <div>
+                        <div class="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center text-2xl font-bold mb-6">
+                            <i class="fa-solid fa-store"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Jual Mesin Hitung Uang</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Menyediakan berbagai tipe unit mesin hitung uang kertas & koin, kondisi Baru maupun Second siap pakai yang sudah diuji ketat.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Fitur Deteksi Uang Palsu (UV/MG/IR)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Merk Glory, Naspac, Kozure, dll.</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Tipe Portable & Heavy Duty Vacuum</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Pengiriman & Demo Gratis Area Terdekat</li>
+                        </ul>
+                    </div>
+                    <a href="#katalog" class="w-full text-center py-3 bg-brand-600 hover:bg-brand-700 text-white font-semibold rounded-xl transition text-sm">
+                        Lihat Katalog Unit
+                    </a>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl transition transform hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-2xl font-bold mb-6">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Tukar Tambah (Trade-In)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Punya mesin hitung uang tua atau rusak yang ingin diperbarui? Tukarkan dengan unit baru/refurbished modern dengan potongan harga menarik.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Penilaian Mesin Lama Cepat</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Menerima Segala Condition & Merk</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Hemat Biaya Operasional Perusahaan</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Penjemputan Langsung ke Lokasi Anda</li>
+                        </ul>
+                    </div>
+                    <a href="#tukar-tambah" class="w-full text-center py-3 bg-slate-900 hover:bg-amber-600 text-white font-semibold rounded-xl transition text-sm">
+                        Hitung Tukar Tambah
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT CATALOG SECTION -->
+    <section id="katalog" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-brand-600 font-bold text-sm tracking-wider uppercase">Unit Siap Pakai</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">Katalog Mesin Hitung Uang</h2>
+                    <p class="text-slate-600 mt-2 text-sm sm:text-base">Pilih kategori mesin hitung uang sesuai budget & spesifikasi usaha Anda.</p>
+                </div>
+
+                <!-- FILTER BUTTONS -->
+                <div class="flex flex-wrap gap-2" id="catalogFilters">
+                    <button onclick="filterCatalog('all')" class="filter-btn active px-4 py-2 text-xs sm:text-sm font-semibold rounded-lg bg-brand-600 text-white transition">Semua Unit</button>
+                    <button onclick="filterCatalog('baru')" class="filter-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Unit Baru</button>
+                    <button onclick="filterCatalog('second')" class="filter-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Second Berkualitas</button>
+                    <button onclick="filterCatalog('heavyduty')" class="filter-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Heavy Duty / Standing</button>
+                </div>
+            </div>
+
+            <!-- PRODUCT GRID -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" id="productGrid">
+                
+                <!-- Product Card 1 -->
+                <div class="product-item baru bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center relative p-4">
+                        <!-- SVG Placeholder Illustration for Money Counter -->
+                        <svg class="w-32 h-32 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="2" y="5" width="20" height="14" rx="2" stroke-width="1.5" fill="#e2e8f0"></rect>
+                            <circle cx="12" cy="12" r="3" stroke-width="1.5" fill="#cbd5e1"></circle>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 9h.01M18 15h.01M6 15h.01M18 9h.01"></path>
+                        </svg>
+                        <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-bold px-2.5 py-1 rounded-md">BARU</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs text-brand-600 font-bold uppercase tracking-wider mb-1">Friction Desktop Counter</div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Mesin Hitung Uang Portable UV/MG</h3>
+                        <p class="text-xs text-slate-600 mb-4">Detektor uang palsu sinar UV, Sensor Magnetik (MG), Kecepatan 1000 lembar/menit, Hemat Listrik.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-200">
+                            <div>
+                                <span class="text-xs text-slate-500 block">Status Stok</span>
+                                <span class="text-sm font-bold text-emerald-600">Ready Stock</span>
+                            </div>
+                            <a href="https://wa.me/6285799942883?text=Halo%20Mas%20Aji,%20saya%20tertarik%20tanya%20harga%20Mesin%20Hitung%20Uang%20Portable%20UV/MG" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-lg transition inline-flex items-center gap-1.5">
+                                <i class="fa-brands fa-whatsapp"></i> Tanya Harga
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-item heavyduty baru bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center relative p-4">
+                        <svg class="w-32 h-32 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="5" y="2" width="14" height="20" rx="2" stroke-width="1.5" fill="#e2e8f0"></rect>
+                            <line x1="8" y1="6" x2="16" y2="6" stroke-width="1.5"></line>
+                            <circle cx="12" cy="14" r="3" stroke-width="1.5" fill="#cbd5e1"></circle>
+                        </svg>
+                        <span class="absolute top-3 left-3 bg-brand-600 text-white text-xs font-bold px-2.5 py-1 rounded-md">HEAVY DUTY</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs text-brand-600 font-bold uppercase tracking-wider mb-1">Standing Vacuum Counter</div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Mesin Hitung Uang Vacuum Heavy Duty</h3>
+                        <p class="text-xs text-slate-600 mb-4">Kapasitas tinggi khusus Bank, Perbankan, BPR & Minimarket. Menghitung uang dalam ikatan tanpa buka plastik.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-200">
+                            <div>
+                                <span class="text-xs text-slate-500 block">Garansi Unit</span>
+                                <span class="text-sm font-bold text-slate-800">1 Tahun Full</span>
+                            </div>
+                            <a href="https://wa.me/6285799942883?text=Halo%20Mas%20Aji,%20saya%20mau%20tanya%20spesifikasi%20dan%20harga%20Mesin%20Hitung%20Uang%20Vacuum%20Standing" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-lg transition inline-flex items-center gap-1.5">
+                                <i class="fa-brands fa-whatsapp"></i> Tanya Harga
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-item second bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center relative p-4">
+                        <svg class="w-32 h-32 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="2" y="5" width="20" height="14" rx="2" stroke-width="1.5" fill="#e2e8f0"></rect>
+                            <circle cx="12" cy="12" r="3" stroke-width="1.5" fill="#cbd5e1"></circle>
+                        </svg>
+                        <span class="absolute top-3 left-3 bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-1 rounded-md">SECOND MULUS</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs text-brand-600 font-bold uppercase tracking-wider mb-1">Refurbished Guaranteed</div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Mesin Hitung Uang Merk Glory / Kozure / Naspac (Second)</h3>
+                        <p class="text-xs text-slate-600 mb-4">Sudah diservise total, ganti karet friction baru, kalibrasi optik presisi, siap kerja keras 95% layaknya baru.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-200">
+                            <div>
+                                <span class="text-xs text-slate-500 block">Hemat Hingga</span>
+                                <span class="text-sm font-bold text-emerald-600">50% Dari Baru</span>
+                            </div>
+                            <a href="https://wa.me/6285799942883?text=Halo%20Mas%20Aji,%20tolong%20kirimkan%20pilihan%20stok%20mesin%20hitung%20uang%20second%20yang%20ready" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-lg transition inline-flex items-center gap-1.5">
+                                <i class="fa-brands fa-whatsapp"></i> Cek Stok Second
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-12 bg-brand-50 border border-brand-200 p-6 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-brand-600 text-white flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-box-open"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-base">Cari Tipe Mesin Hitung Uang / Merk Tertentu?</h4>
+                        <p class="text-xs sm:text-sm text-slate-600">Sebutkan kebutuhan merk atau tipe yang sedang Anda cari (Glory, Promax, Kozure, Naspac, Toshio, dll.).</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/6285799942883?text=Halo%20Mas%20Aji,%20saya%20mencari%20mesin%20hitung%20uang%20tipe/merk%20spesifik" target="_blank" class="shrink-0 bg-slate-900 hover:bg-brand-600 text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl transition">
+                    Request Tipe Khusus
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRADE-IN CALCULATOR SECTION -->
+    <section id="tukar-tambah" class="py-20 bg-slate-900 text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-amber-400 font-bold text-sm tracking-wider uppercase"><i class="fa-solid fa-arrows-repeat"></i> Program Tukar Tambah</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+                        Tukarkan Mesin Lama Anda, Dapatkan Unit Baru Segar!
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Punya mesin hitung uang tua yang sering macet atau rusak? Jangan dibiarkan menumpuk! Kami menerima tukar tambah dengan taksiran harga wajar untuk mengurangi biaya pembelian mesin baru Anda.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-sm shrink-0">1</div>
+                            <div>
+                                <h3 class="font-semibold text-white text-sm">Pilih Informasi Mesin Lama</h3>
+                                <p class="text-xs text-slate-400">Isi data merk dan kondisi mesin Anda saat ini pada form simulasi.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-sm shrink-0">2</div>
+                            <div>
+                                <h3 class="font-semibold text-white text-sm">Dapatkan Taksiran Awal Cepat</h3>
+                                <p class="text-xs text-slate-400">Sistem akan menghitung perkiraan potongan tukar tambah.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-sm shrink-0">3</div>
+                            <div>
+                                <h3 class="font-semibold text-white text-sm">Teknisi Datang / Kirim Foto</h3>
+                                <p class="text-xs text-slate-400">Mas Aji akan memverifikasi dan membawa unit pengganti langsung ke lokasi Anda.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIMULATOR FORM -->
+                <div class="lg:col-span-7">
+                    <div class="bg-slate-800 border border-slate-700 p-6 sm:p-8 rounded-2xl shadow-2xl">
+                        <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                            <i class="fa-solid fa-calculator text-amber-400"></i> Form Simulasi Tukar Tambah & Service
+                        </h3>
+
+                        <form id="tradeInForm" onsubmit="handleTradeInSubmit(event)" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Nama Anda / Instansi</label>
+                                    <input type="text" id="custName" required placeholder="Contoh: Pak Budi (Koperasi Semarang)" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-500">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Kota / Lokasi Anda</label>
+                                    <input type="text" id="custCity" required placeholder="Contoh: Pedurungan, Semarang / Jogja" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-500">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Jenis Pengajuan</label>
+                                    <select id="requestType" onchange="toggleFormFields()" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-500">
+                                        <option value="Tukar Tambah Unit">Tukar Tambah (Trade-In)</option>
+                                        <option value="Service Panggilan">Jasa Service / Repair</option>
+                                        <option value="Beli Unit Baru/Second">Pembelian Mesin Hitung Uang</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Merk / Tipe Mesin Saat Ini</label>
+                                    <input type="text" id="machineBrand" placeholder="Contoh: Glory GNH-710 / Kozure / Tidak Tahu" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-500">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1.5">Kondisi / Kendala Mesin</label>
+                                <textarea id="machineCondition" rows="3" placeholder="Contoh: Mesin mati total, sering nyangkut kertas, atau mau upgrade ke tipe yang lebih baru..." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-500"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 font-bold py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-base">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Kirim Simulasi ke WA Mas Aji</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE COVERAGE AREA SECTION -->
+    <section id="area" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-sm tracking-wider uppercase">Jangkauan Operasional</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Melayani Seluruh DIY & Jawa Tengah</h2>
+                <p class="text-slate-600 mt-4 text-base">
+                    Pusat workshop kami berlokasi di Pedurungan, Semarang. Kami siap datang langsung ke tempat Anda!
+                </p>
+            </div>
+
+            <!-- REGION GRID -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+                <!-- Semarang Raya -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm">
+                    <div class="w-10 h-10 mx-auto mb-3 bg-brand-100 text-brand-600 rounded-xl flex items-center justify-center text-lg font-bold">
+                        <i class="fa-solid fa-city"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">Semarang Raya</h3>
+                    <p class="text-xs text-slate-500">Pedurungan, Banyumanik, Ungaran, Kendal, Demak, Salatiga</p>
+                </div>
+
+                <!-- DIY Yogyakarta -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm">
+                    <div class="w-10 h-10 mx-auto mb-3 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center text-lg font-bold">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">D.I. Yogyakarta</h3>
+                    <p class="text-xs text-slate-500">Kota Jogja, Sleman, Bantul, Kulon Progo, Gunungkidul</p>
+                </div>
+
+                <!-- Soloraya -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm">
+                    <div class="w-10 h-10 mx-auto mb-3 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-lg font-bold">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">Soloraya</h3>
+                    <p class="text-xs text-slate-500">Surakarta (Solo), Boyolali, Klaten, Sukoharjo, Karanganyar</p>
+                </div>
+
+                <!-- Pantura & Sekitarnya -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center shadow-sm">
+                    <div class="w-10 h-10 mx-auto mb-3 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-lg font-bold">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">Kudus, Pati & Sekitar</h3>
+                    <p class="text-xs text-slate-500">Kudus, Pati, Jepara, Rembang, Magelang, Pekalongan</p>
+                </div>
+            </div>
+
+            <!-- AREA INTERACTIVE CHECKER -->
+            <div class="mt-10 bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm max-w-2xl mx-auto">
+                <h3 class="text-base font-bold text-slate-900 mb-3 text-center">Cek Apakah Kota Anda Termasuk Area Layanan?</h3>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <input type="text" id="citySearchInput" placeholder="Ketik nama kota/kecamatan Anda..." class="flex-1 bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-brand-500">
+                    <button onclick="checkCityCoverage()" class="bg-brand-600 hover:bg-brand-700 text-white font-bold px-6 py-3 rounded-xl transition text-sm">
+                        Cek Area
+                    </button>
+                </div>
+                <div id="citySearchResult" class="mt-4 text-center text-sm font-semibold hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US & TESTIMONIALS -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-sm tracking-wider uppercase">Keunggulan Kami</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Mengapa Memilih Aji Teknik?</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-50 text-brand-600 rounded-2xl flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Respon Cepat</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm">Tanggap menangani keluhan mesin hitung uang Anda agar operasional tidak terganggu.</p>
+                </div>
+
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-emerald-50 text-emerald-600 rounded-2xl flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fa-solid fa-user-gear"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Teknisi Pengalaman</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm">Ditangani langsung oleh Mas Aji dengan pemahaman mendalam berbagai brand & tipe mesin.</p>
+                </div>
+
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-amber-50 text-amber-600 rounded-2xl flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Harga Transparan</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm">Estimasi biaya disampaikan secara terbuka sebelum perbaikan dimulai.</p>
+                </div>
+
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fa-solid fa-shield-heart"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Garansi Terjamin</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm">Setiap unit baru, second, maupun hasil perbaikan dilengkapi jaminan garansi.</p>
+                </div>
+            </div>
+
+            <!-- TESTIMONIAL CARDS -->
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <div class="flex text-amber-400 mb-3 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm italic mb-4">"Mesin hitung uang di toko mas kami mendadak macet total. Panggil Mas Aji, hari itu juga langsung diproses dan normal kembali. Mantap sekali servicenya!"</p>
+                    <div class="font-bold text-slate-900 text-sm">Hj. Endang</div>
+                    <div class="text-xs text-slate-500">Pemilik Toko Emas - Semarang</div>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <div class="flex text-amber-400 mb-3 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm italic mb-4">"Tukar tambah 2 mesin lama kantor koperasi kami dengan unit baru. Prosesnya gampang, taksiran harganya wajar, plus diajari cara perawatannya."</p>
+                    <div class="font-bold text-slate-900 text-sm">Pak Gunawan</div>
+                    <div class="text-xs text-slate-500">Pengurus Koperasi - Magelang</div>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <div class="flex text-amber-400 mb-3 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm italic mb-4">"Beli unit second rasa baru dari Aji Teknik. Sensor deteksi uang palsunya jos presisi. Pengiriman ke Sleman Jogja juga lancar."</p>
+                    <div class="font-bold text-slate-900 text-sm">Suryo P.</div>
+                    <div class="text-xs text-slate-500">Usaha Grosir - Sleman, DIY</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ & LOCATION SECTION -->
+    <section id="lokasi" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- FAQ -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div>
+                        <span class="text-brand-400 font-bold text-sm tracking-wider uppercase">Pertanyaan Sering Diajukan</span>
+                        <h2 class="text-3xl font-extrabold text-white mt-1">FAQ Mesin Hitung Uang</h2>
+                    </div>
+
+                    <div class="space-y-3">
+                        <details class="bg-slate-800 border border-slate-700 rounded-xl p-4 group [&_summary::-webkit-details-marker]:hidden">
+                            <summary class="flex items-center justify-between font-semibold text-sm cursor-pointer text-white">
+                                <span>Apakah bisa service panggilan ke lokasi kantor / toko?</span>
+                                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
+                            </summary>
+                            <p class="mt-3 text-xs text-slate-300 leading-relaxed border-t border-slate-700/60 pt-3">
+                                Ya, kami menyediakan jasa service panggilan untuk wilayah Kota Semarang, Kabupaten Semarang, Demak, Kendal, Kudus, Solo, Jogja, dan area sekitarnya di Jateng & DIY.
+                            </p>
+                        </details>
+
+                        <details class="bg-slate-800 border border-slate-700 rounded-xl p-4 group [&_summary::-webkit-details-marker]:hidden">
+                            <summary class="flex items-center justify-between font-semibold text-sm cursor-pointer text-white">
+                                <span>Merk mesin hitung uang apa saja yang bisa diperbaiki?</span>
+                                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
+                            </summary>
+                            <p class="mt-3 text-xs text-slate-300 leading-relaxed border-t border-slate-700/60 pt-3">
+                                Kami bisa menangani hampir semua brand popular seperti Glory, Naspac, Kozure, Promax, Prime, Bill Counter, Toshio, ZSA, Daiko, Secure, dan lain-lain.
+                            </p>
+                        </details>
+
+                        <details class="bg-slate-800 border border-slate-700 rounded-xl p-4 group [&_summary::-webkit-details-marker]:hidden">
+                            <summary class="flex items-center justify-between font-semibold text-sm cursor-pointer text-white">
+                                <span>Bagaimana prosedur tukar tambah mesin hitung uang?</span>
+                                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
+                            </summary>
+                            <p class="mt-3 text-xs text-slate-300 leading-relaxed border-t border-slate-700/60 pt-3">
+                                Cukup kirimkan foto/video kondisi mesin lama Anda via WhatsApp. Kami berikan taksiran harga. Jika sepakat, teknisi kami akan mengantarkan unit baru dan mengambil unit lama Anda.
+                            </p>
+                        </details>
+
+                        <details class="bg-slate-800 border border-slate-700 rounded-xl p-4 group [&_summary::-webkit-details-marker]:hidden">
+                            <summary class="flex items-center justify-between font-semibold text-sm cursor-pointer text-white">
+                                <span>Apakah ada garansi setelah perbaikan?</span>
+                                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
+                            </summary>
+                            <p class="mt-3 text-xs text-slate-300 leading-relaxed border-t border-slate-700/60 pt-3">
+                                Tentu! Semua pengerjaan perbaikan dan penggantian suku cadang mendapatkan garansi kerja resmi dari Aji Teknik.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- ADDRESS & CONTACT INFO -->
+                <div class="lg:col-span-6">
+                    <div class="bg-slate-800 border border-slate-700 p-6 sm:p-8 rounded-2xl h-full flex flex-col justify-between">
+                        <div>
+                            <span class="text-emerald-400 font-bold text-sm tracking-wider uppercase">Workshop & Alamat</span>
+                            <h2 class="text-2xl font-bold text-white mt-1 mb-6">Aji Teknik Semarang</h2>
+
+                            <div class="space-y-4 text-sm text-slate-300">
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-location-dot text-brand-400 text-lg mt-1"></i>
+                                    <div>
+                                        <strong class="text-white block">Alamat Workshop:</strong>
+                                        Jl. Jaten IV, Pedurungan Tengah, Kec. Pedurungan, Kota Semarang, Jawa Tengah 50192
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-user text-brand-400 text-lg"></i>
+                                    <div>
+                                        <strong class="text-white">Kontak / Penanggung Jawab:</strong> Mas Aji
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-phone text-emerald-400 text-lg"></i>
+                                    <div>
+                                        <strong class="text-white">Telepon / WhatsApp:</strong> 085799942883
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-clock text-amber-400 text-lg"></i>
+                                    <div>
+                                        <strong class="text-white">Jam Operasional:</strong> Senin - Sabtu (08.00 - 18.00 WIB)
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 space-y-3 pt-6 border-t border-slate-700">
+                            <a href="https://maps.google.com/?cid=9145206067643570063&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-slate-700 hover:bg-slate-600 text-white font-semibold py-3 px-4 rounded-xl transition text-sm">
+                                <i class="fa-solid fa-map-location-dot text-brand-400"></i>
+                                <span>Buka Petunjuk Arah di Google Maps</span>
+                            </a>
+
+                            <a href="https://wa.me/6285799942883?text=Halo%20Mas%20Aji,%20saya%20mau%20menanyakan%20lokasi%20workshop%20Aji%20Teknik" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-4 rounded-xl transition text-sm">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Hubungi Mas Aji via WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-800 text-xs sm:text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <p class="font-semibold text-slate-300">© 2026 Aji Teknik Semarang.</p>
+                <p class="text-xs text-slate-500">Spesialis Jasa Service, Jual & Tukar Tambah Mesin Hitung Uang Area Jawa Tengah & DIY.</p>
+            </div>
+            <div>
+                <a href="tel:085799942883" class="hover:text-emerald-400 transition font-bold"><i class="fa-solid fa-phone mr-1"></i> 0857-9994-2883 (Aji)</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/6285799942883?text=Halo%20Mas%20Aji,%20saya%20ingin%20tanya%20layanan%20mesin%20hitung%20uang" target="_blank" class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition transform group" aria-label="Chat WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <span class="absolute right-16 bg-slate-900 text-white text-xs font-semibold px-3 py-1.5 rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition duration-300 shadow">
+            Chat Mas Aji Sekarang
+        </span>
+    </a>
+
+    <script>
+        // Mobile Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile drawer on navigation link click
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Quick WhatsApp Selection from Hero Buttons
+        function quickSelectWhatsApp(serviceType) {
+            const message = encodeURIComponent(`Halo Mas Aji, saya tertarik dengan layanan: *${serviceType}*. Mohon informasi lebih lanjut.`);
+            window.open(`https://wa.me/6285799942883?text=${message}`, '_blank');
+        }
+
+        // Filter Catalog Function
+        function filterCatalog(category) {
+            // Toggle active filter button style
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            filterBtns.forEach(btn => {
+                btn.classList.remove('bg-brand-600', 'text-white');
+                btn.classList.add('bg-slate-100', 'text-slate-700');
+            });
+            event.target.classList.remove('bg-slate-100', 'text-slate-700');
+            event.target.classList.add('bg-brand-600', 'text-white');
+
+            // Filter items
+            const items = document.querySelectorAll('.product-item');
+            items.forEach(item => {
+                if (category === 'all') {
+                    item.style.display = 'block';
+                } else {
+                    if (item.classList.contains(category)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                }
+            });
+        }
+
+        // Toggle Form Fields dynamically if needed
+        function toggleFormFields() {
+            const reqType = document.getElementById('requestType').value;
+            // Additional field adjustments can be handled here
+        }
+
+        // Trade-In Form Submit Handler
+        function handleTradeInSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('custName').value.trim();
+            const city = document.getElementById('custCity').value.trim();
+            const reqType = document.getElementById('requestType').value;
+            const brand = document.getElementById('machineBrand').value.trim() || 'Belum diisi';
+            const condition = document.getElementById('machineCondition').value.trim() || 'Tidak ada detail khusus';
+
+            const text = `Halo Mas Aji (Aji Teknik), saya ingin mengajukan *${reqType}*.\n\n` +
+                         `*Nama:* ${name}\n` +
+                         `*Lokasi:* ${city}\n` +
+                         `*Merk/Tipe Mesin:* ${brand}\n` +
+                         `*Kondisi / Catatan:* ${condition}\n\n` +
+                         `Mohon estimasi harga / info jadwal teknisi. Terima kasih!`;
+
+            const waUrl = `https://wa.me/6285799942883?text=${encodeURIComponent(text)}`;
+            window.open(waUrl, '_blank');
+        }
+
+        // Service Area Coverage Checker
+        function checkCityCoverage() {
+            const input = document.getElementById('citySearchInput').value.trim().toLowerCase();
+            const resultDiv = document.getElementById('citySearchResult');
+
+            if (!input) {
+                resultDiv.className = "mt-4 text-center text-sm font-semibold text-amber-600 block";
+                resultDiv.innerText = "Silakan masukkan nama kota atau kecamatan Anda.";
+                return;
+            }
+
+            const coveredCities = [
+                'semarang', 'pedurungan', 'banyumanik', 'ungaran', 'kendal', 'demak', 'salatiga',
+                'jogja', 'yogyakarta', 'sleman', 'bantul', 'kulon progo', 'gunungkidul',
+                'solo', 'surakarta', 'boyolali', 'klaten', 'sukoharjo', 'karanganyar',
+                'kudus', 'pati', 'jepara', 'rembang', 'magelang', 'pekalongan', 'batang', 'purwokerto', 'cilacap'
+            ];
+
+            const isCovered = coveredCities.some(city => input.includes(city) || city.includes(input));
+
+            resultDiv.classList.remove('hidden');
+            if (isCovered) {
+                resultDiv.className = "mt-4 text-center text-sm font-semibold text-emerald-600 block p-3 bg-emerald-50 rounded-xl border border-emerald-200";
+                resultDiv.innerHTML = `<i class="fa-solid fa-circle-check text-base mr-1"></i> Ya! Lokasi <strong>${input.toUpperCase()}</strong> termasuk dalam jangkauan service panggilan & pengiriman Aji Teknik!`;
+            } else {
+                resultDiv.className = "mt-4 text-center text-sm font-semibold text-brand-600 block p-3 bg-brand-50 rounded-xl border border-brand-200";
+                resultDiv.innerHTML = `<i class="fa-solid fa-circle-info text-base mr-1"></i> Lokasi <strong>${input.toUpperCase()}</strong> tetap melayani pengiriman unit & paket service. Hubungi Mas Aji untuk kepastian tim panggilan.`;
+            }
+        }
+    </script>
+</body>
+</html>
